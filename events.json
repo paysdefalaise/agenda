@@ -1,38 +1,6 @@
 {
     "events":  [
                    {
-                       "title":  "Conference des Maires",
-                       "start":  "2026-11-05T18:00:00.0000000",
-                       "end":  "2026-11-05T20:00:00.0000000",
-                       "location":  "Mairie de Versainville",
-                       "category":  "Evenement",
-                       "allDay":  false
-                   },
-                   {
-                       "title":  "Conseil communautaire",
-                       "start":  "2026-11-12T18:00:00.0000000",
-                       "end":  "2026-11-12T20:00:00.0000000",
-                       "location":  "Maison de la musique",
-                       "category":  "Conseil",
-                       "allDay":  false
-                   },
-                   {
-                       "title":  "Commission finances",
-                       "start":  "2026-11-17T18:00:00.0000000",
-                       "end":  "2026-11-17T19:30:00.0000000",
-                       "location":  "Grande salle du siege",
-                       "category":  "Commission",
-                       "allDay":  false
-                   },
-                   {
-                       "title":  "Commission environnement",
-                       "start":  "2026-11-19T18:00:00.0000000",
-                       "end":  "2026-11-19T19:30:00.0000000",
-                       "location":  "Grande salle du siege",
-                       "category":  "Commission",
-                       "allDay":  false
-                   },
-                   {
                        "title":  "Bureau communautaire",
                        "start":  "2026-12-03T18:00:00.0000000",
                        "end":  "2026-12-03T20:00:00.0000000",
@@ -57,6 +25,14 @@
                        "allDay":  false
                    },
                    {
+                       "title":  "CODIR EPIC",
+                       "start":  "2027-02-02T18:00:00.0000000",
+                       "end":  "2027-02-02T19:30:00.0000000",
+                       "location":  "Salle Pedro Martin OT",
+                       "category":  "CODIR",
+                       "allDay":  false
+                   },
+                   {
                        "title":  "Bureau communautaire",
                        "start":  "2027-02-04T18:00:00.0000000",
                        "end":  "2027-02-04T20:00:00.0000000",
@@ -68,6 +44,14 @@
                        "title":  "Commission dev eco",
                        "start":  "2027-02-08T18:00:00.0000000",
                        "end":  "2027-02-08T19:30:00.0000000",
+                       "location":  "Grande salle du siege",
+                       "category":  "Commission",
+                       "allDay":  false
+                   },
+                   {
+                       "title":  "Commission environnement",
+                       "start":  "2027-02-11T18:00:00.0000000",
+                       "end":  "2027-02-11T19:30:00.0000000",
                        "location":  "Grande salle du siege",
                        "category":  "Commission",
                        "allDay":  false
@@ -97,6 +81,22 @@
                        "allDay":  false
                    },
                    {
+                       "title":  "CODIR EPIC",
+                       "start":  "2027-03-16T18:00:00.0000000",
+                       "end":  "2027-03-16T19:30:00.0000000",
+                       "location":  "Salle Pedro Martin OT",
+                       "category":  "CODIR",
+                       "allDay":  false
+                   },
+                   {
+                       "title":  "Commission d. economique",
+                       "start":  "2027-03-22T18:00:00.0000000",
+                       "end":  "2027-03-22T19:30:00.0000000",
+                       "location":  "Grande salle du siege",
+                       "category":  "Commission",
+                       "allDay":  false
+                   },
+                   {
                        "title":  "Conseil communautaire",
                        "start":  "2027-03-25T18:00:00.0000000",
                        "end":  "2027-03-25T20:00:00.0000000",
@@ -111,7 +111,15 @@
                        "location":  "Grande salle du siege",
                        "category":  "Bureauc",
                        "allDay":  false
+                   },
+                   {
+                       "title":  "Conseil communautaire",
+                       "start":  "2027-05-13T18:00:00.0000000",
+                       "end":  "2027-05-13T20:00:00.0000000",
+                       "location":  "Maison de la musique",
+                       "category":  "Conseil",
+                       "allDay":  false
                    }
                ],
-    "generatedAt":  "2026-11-04T13:52:16.8946429+01:00"
+    "generatedAt":  "2026-11-23T08:05:53.5348220+01:00"
 }
